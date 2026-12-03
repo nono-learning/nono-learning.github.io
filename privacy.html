@@ -37,7 +37,7 @@ a{color:var(--grape);font-weight:700}
 <div class="wrap">
   <header>
     <img src="img/apple-touch-icon.png" alt="">
-    <div><h1 id="h">سياسة الخصوصية</h1><p class="sub" id="s">تطبيق نونو والتعلّم · آخر تحديث: ٢٤ نوفمبر ٢٠٢٦</p></div>
+    <div><h1 id="h">سياسة الخصوصية</h1><p class="sub" id="s">تطبيق نونو والتعلّم · آخر تحديث: ٣ ديسمبر ٢٠٢٦</p></div>
   </header>
   <div class="tabs" role="tablist">
     <button role="tab" id="tAr" aria-selected="true">العربية</button>
@@ -69,11 +69,20 @@ a{color:var(--grape);font-weight:700}
     <ul>
       <li>مفيش إعلانات في التطبيق.</li>
       <li>مش بنستخدم أدوات تتبّع أو تحليلات، ولا بنعرف مكان الجهاز.</li>
-      <li>مش بنستخدم الكاميرا ولا الميكروفون.</li>
+      <li>مش بنستخدم الكاميرا.</li>
       <li>مش بنبيع البيانات، ومش بنشاركها مع أي حد، ومش بنستخدم الإيميلات في إعلانات.</li>
       <li>مش بنطلب من الطفل أي بيانات شخصية. الاسم بيكتبه ولي الأمر، وممكن يكون اسم مستعار.</li>
     </ul>
 
+    <h2>الميكروفون (لعبة «قولها بصوتك»)</h2>
+    <p>في لعبة «قولها بصوتك» الطفل بيقول الكلمة بصوته عشان يتدرّب على النطق. الميكروفون بيشتغل بس لما الطفل يدوس على زرار الميكروفون، وبعد ما ولي الأمر يوافق على الإذن مرة واحدة.</p>
+    <ul>
+      <li>الصوت بيتحوّل لكلام مكتوب عن طريق خدمة التعرّف على الكلام الموجودة في الموبايل نفسه (خدمة جوجل في أغلب الموبايلات)، وبتتبع سياسة خصوصية جوجل.</li>
+      <li>إحنا مش بنسجّل الصوت ولا بنحفظه ولا بيوصلنا. التطبيق بياخد الكلمة المكتوبة بس عشان يعرف الطفل نطق صح ولا لأ، وبعدها بيمسحها.</li>
+      <li>تقدر تقفل إذن الميكروفون في أي وقت من إعدادات الموبايل، وباقي التطبيق هيشتغل عادي.</li>
+    </ul>
+    <h2>الإشعارات</h2>
+    <p>لو ولي الأمر فعّل «التذكير اليومي» من ركن الأهل، التطبيق بيبعت إشعار واحد في اليوم في الميعاد اللي اختاره. الإشعار بيتعمل على الموبايل نفسه، ومش بنستخدم أي بيانات عشانه. تقدر تقفله من ركن الأهل أو من إعدادات الموبايل.</p>
     <h2>حماية البيانات</h2>
     <p>البيانات بتتنقل مشفّرة، وقاعدة البيانات مقفولة بحيث كل ولي أمر يقدر يشوف بياناته هو بس. الخدمات اللي بنستخدمها لحفظ البيانات هي خدمات Google Firebase، وبتلتزم بسياسة خصوصية جوجل.</p>
 
@@ -119,11 +128,20 @@ a{color:var(--grape);font-weight:700}
     <ul>
       <li>There are no ads in the app.</li>
       <li>We don't use analytics or tracking tools, and we don't collect location.</li>
-      <li>We don't use the camera or the microphone.</li>
+      <li>We don't use the camera.</li>
       <li>We don't sell or share data with anyone, and we don't use email addresses for marketing.</li>
       <li>We don't ask children for personal information. The name is entered by the parent and can be a nickname.</li>
     </ul>
 
+    <h2>Microphone ("Say it" game)</h2>
+    <p>In the "Say it" game the child says the word out loud to practise pronunciation. The microphone is only used while the child taps the microphone button, after a parent allows the permission once.</p>
+    <ul>
+      <li>The speech is turned into text by the phone's own speech recognition service (Google's service on most phones), which follows Google's privacy policy.</li>
+      <li>We don't record, store or receive the audio. The app only uses the recognised word to check if it was said correctly, then discards it.</li>
+      <li>You can turn the microphone permission off at any time in the phone settings; the rest of the app keeps working.</li>
+    </ul>
+    <h2>Notifications</h2>
+    <p>If a parent turns on the "daily reminder" in the parents' corner, the app shows one notification a day at the chosen time. It is created on the phone itself and uses no data. You can turn it off in the parents' corner or in the phone settings.</p>
     <h2>Security</h2>
     <p>Data is encrypted in transit, and the database is locked so each parent can access only their own data. Storage is provided by Google Firebase, which follows Google's privacy policy.</p>
 
@@ -148,7 +166,7 @@ a{color:var(--grape);font-weight:700}
 </div>
 <script>
 (function(){
-  var T={ar:["سياسة الخصوصية","تطبيق نونو والتعلّم · آخر تحديث: ٢٤ نوفمبر ٢٠٢٦","rtl","ar"],en:["Privacy Policy","Nono & Learning app · Last updated: November 24, 2026","ltr","en"]};
+  var T={ar:["سياسة الخصوصية","تطبيق نونو والتعلّم · آخر تحديث: ٣ ديسمبر ٢٠٢٦","rtl","ar"],en:["Privacy Policy","Nono & Learning app · Last updated: December 3, 2026","ltr","en"]};
   function set(l){
     document.getElementById('ar').hidden=l!=='ar';document.getElementById('en').hidden=l!=='en';
     document.getElementById('tAr').setAttribute('aria-selected',l==='ar');document.getElementById('tEn').setAttribute('aria-selected',l==='en');
